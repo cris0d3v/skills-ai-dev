@@ -2,6 +2,21 @@
   "$schema": "./schemas/catalog.schema.json",
   "skills": [
     {
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "author": "anthropics",
+      "owner": "third-party/anthropics",
+      "license": "Apache-2.0",
+      "source": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design",
+      "tags": [
+        "design",
+        "frontend",
+        "ui",
+        "typography"
+      ],
+      "path": "skills/third-party/anthropics/frontend-design/SKILL.md"
+    },
+    {
       "name": "threejs-animation",
       "description": "Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing glTF animations, posing bones, driving morph targets, or mixing and crossfading clips.",
       "author": "CloudAI-X",

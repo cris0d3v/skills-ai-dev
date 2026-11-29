@@ -12,6 +12,7 @@ These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` w
 
 | Skill | Original author | Source | Upstream license | Permission |
 | --- | --- | --- | --- | --- |
+| [frontend-design](skills/third-party/anthropics/frontend-design/SKILL.md) | Anthropic (anthropics) | https://github.com/anthropics/skills | Apache-2.0 | Apache-2.0 license with attribution; see `ORIGIN.md` |
 | [threejs-animation](skills/third-party/cloudai-x/threejs-animation/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [threejs-asset-pipeline](skills/third-party/cloudai-x/threejs-asset-pipeline/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [threejs-fundamentals](skills/third-party/cloudai-x/threejs-fundamentals/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
