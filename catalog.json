@@ -632,6 +632,20 @@
         "installer"
       ],
       "path": "skills/third-party/vercel-labs/find-skills/SKILL.md"
+    },
+    {
+      "name": "solana-payments",
+      "description": "Production Solana payments — accept, verify, settle, and off-ramp. Extends solana-dev-skill with the full consumer/merchant payment lifecycle: Solana Pay transfer requests and transaction requests, server-side payment verification (findReference/validateTransfer, idempotency, replay protection), stablecoin rails (USDC/USDG/PYUSD + Token-2022 gotchas), gasless/sponsored transactions for users without SOL, merchant backends (order state machines, webhooks, reconciliation), fiat on/off-ramps including Pix (Brazil) via the Solana Developer Platform and ramp providers, and the legacy-web3.js ↔ @solana/pay/@solana/kit interop boundary (Solana Pay is kit-native; the bridge is for code that still uses web3.js). For program development (Anchor, Pinocchio) and core frontend, delegates to solana-dev-skill.",
+      "author": "xinaids",
+      "owner": "third-party/xinaids",
+      "license": "MIT",
+      "source": "https://github.com/xinaids/solana-payments-skill/tree/7b73ee4f741dae8574eaf2b48025cbb09a436cb1/skill",
+      "tags": [
+        "solana",
+        "payments",
+        "stablecoins"
+      ],
+      "path": "skills/third-party/xinaids/solana-payments/SKILL.md"
     }
   ]
 }
