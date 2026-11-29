@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Skills catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "skills"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "skills": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/skill" }
+    }
+  },
+  "definitions": {
+    "skill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "description", "author", "owner", "license", "source", "tags", "path"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "description": { "type": "string", "minLength": 1 },
+        "author": { "type": ["string", "null"] },
+        "owner": {
+          "type": "string",
+          "pattern": "^(own|third-party/[a-z0-9]+(?:-[a-z0-9]+)*)$"
+        },
+        "license": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9.+-]+$"
+        },
+        "source": { "type": ["string", "null"] },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^skills/(own/[^/]+|third-party/[^/]+/[^/]+)/SKILL\\.md$"
+        }
+      }
+    }
+  }
+}
