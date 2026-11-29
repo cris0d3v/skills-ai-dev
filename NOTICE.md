@@ -35,6 +35,9 @@ These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` w
 | [higgsfield-video-explainer](skills/third-party/higgsfield-ai/higgsfield-video-explainer/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [higgsfield-websites](skills/third-party/higgsfield-ai/higgsfield-websites/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [higgsfield-youtube-thumbnail](skills/third-party/higgsfield-ai/higgsfield-youtube-thumbnail/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [context7-cli](skills/third-party/upstash/context7-cli/SKILL.md) | Upstash, Inc. (upstash) | https://github.com/upstash/context7 | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [context7-mcp](skills/third-party/upstash/context7-mcp/SKILL.md) | Upstash, Inc. (upstash) | https://github.com/upstash/context7 | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [find-docs](skills/third-party/upstash/find-docs/SKILL.md) | Upstash, Inc. (upstash) | https://github.com/upstash/context7 | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [find-skills](skills/third-party/vercel-labs/find-skills/SKILL.md) | vercel-labs (Vercel, Inc.) | https://github.com/vercel-labs/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 
 When adding a third-party skill, complete this table and its `ORIGIN.md`. If you cannot document the usage permission, do not publish it here.

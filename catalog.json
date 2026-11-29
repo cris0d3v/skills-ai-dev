@@ -326,6 +326,48 @@
       "path": "skills/third-party/higgsfield-ai/higgsfield-youtube-thumbnail/SKILL.md"
     },
     {
+      "name": "context7-cli",
+      "description": "Use the ctx7 CLI to fetch library documentation and configure Context7 MCP. Activate when the user mentions \"ctx7\" or \"context7\", needs current docs for any library, or needs to set up Context7 for their AI coding agent.",
+      "author": "upstash",
+      "owner": "third-party/upstash",
+      "license": "MIT",
+      "source": "https://github.com/upstash/context7/tree/dd443f807fb8d4d54ed05ffde176b21c159530ae/skills/context7-cli",
+      "tags": [
+        "docs",
+        "cli",
+        "context7"
+      ],
+      "path": "skills/third-party/upstash/context7-cli/SKILL.md"
+    },
+    {
+      "name": "context7-mcp",
+      "description": "This skill should be used when the user asks about libraries, frameworks, API references, or needs code examples. Activates for setup questions, code generation involving libraries, or mentions of specific frameworks like React, Vue, Next.js, Prisma, Supabase, etc.",
+      "author": "upstash",
+      "owner": "third-party/upstash",
+      "license": "MIT",
+      "source": "https://github.com/upstash/context7/tree/dd443f807fb8d4d54ed05ffde176b21c159530ae/skills/context7-mcp",
+      "tags": [
+        "docs",
+        "mcp",
+        "context7"
+      ],
+      "path": "skills/third-party/upstash/context7-mcp/SKILL.md"
+    },
+    {
+      "name": "find-docs",
+      "description": "Retrieves up-to-date documentation, API references, and code examples for any developer technology. Use this skill whenever the user asks about a specific library, framework, SDK, CLI tool, or cloud service — even for well-known ones like React, Next.js, Prisma, Express, Tailwind, Django, or Spring Boot. Your training data may not reflect recent API changes or version updates.\nAlways use for: API syntax questions, configuration options, version migration issues, \"how do I\" questions mentioning a library name, debugging that involves library-specific behavior, setup instructions, and CLI tool usage.\nUse even when you think you know the answer — do not rely on training data for API details, signatures, or configuration options as they are frequently outdated. Always verify against current docs. Prefer this over web search for library documentation and API details.",
+      "author": "upstash",
+      "owner": "third-party/upstash",
+      "license": "MIT",
+      "source": "https://github.com/upstash/context7/tree/dd443f807fb8d4d54ed05ffde176b21c159530ae/skills/find-docs",
+      "tags": [
+        "docs",
+        "discovery",
+        "context7"
+      ],
+      "path": "skills/third-party/upstash/find-docs/SKILL.md"
+    },
+    {
       "name": "find-skills",
       "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
       "author": "vercel-labs",
