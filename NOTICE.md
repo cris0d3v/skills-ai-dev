@@ -1,0 +1,17 @@
+# License and attribution notice
+
+This repository **has no global license**. The absence of a license does not mean public domain: the content remains protected by the rights of its respective authors. Usage terms are declared **per skill** in the `license` field of `SKILL.md`.
+
+## Own skills
+
+These live in `skills/own/`. Their license is declared in each `SKILL.md` and, when it is not `proprietary`, they include a `LICENSE` file inside the skill folder.
+
+## Third-party skills
+
+These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` with the original author, source URL, upstream license, usage permission, and any modifications applied.
+
+| Skill | Original author | Source | Upstream license | Permission |
+| --- | --- | --- | --- | --- |
+| _No third-party skills yet._ | | | | |
+
+When adding a third-party skill, complete this table and its `ORIGIN.md`. If you cannot document the usage permission, do not publish it here.
