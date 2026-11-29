@@ -52,6 +52,7 @@ These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` w
 | [verification-before-completion](skills/third-party/obra/verification-before-completion/SKILL.md) | obra (Jesse Vincent) | https://github.com/obra/superpowers | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [writing-plans](skills/third-party/obra/writing-plans/SKILL.md) | obra (Jesse Vincent) | https://github.com/obra/superpowers | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [writing-skills](skills/third-party/obra/writing-skills/SKILL.md) | obra (Jesse Vincent) | https://github.com/obra/superpowers | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [solana-dev](skills/third-party/solana-foundation/solana-dev/SKILL.md) | Solana Foundation (solana-foundation) | https://github.com/solana-foundation/solana-dev-skill | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [context7-cli](skills/third-party/upstash/context7-cli/SKILL.md) | Upstash, Inc. (upstash) | https://github.com/upstash/context7 | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [context7-mcp](skills/third-party/upstash/context7-mcp/SKILL.md) | Upstash, Inc. (upstash) | https://github.com/upstash/context7 | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [find-docs](skills/third-party/upstash/find-docs/SKILL.md) | Upstash, Inc. (upstash) | https://github.com/upstash/context7 | MIT | MIT license with attribution; see `ORIGIN.md` |
