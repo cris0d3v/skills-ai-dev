@@ -12,6 +12,19 @@ These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` w
 
 | Skill | Original author | Source | Upstream license | Permission |
 | --- | --- | --- | --- | --- |
+| [threejs-animation](skills/third-party/cloudai-x/threejs-animation/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-asset-pipeline](skills/third-party/cloudai-x/threejs-asset-pipeline/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-fundamentals](skills/third-party/cloudai-x/threejs-fundamentals/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-geometry](skills/third-party/cloudai-x/threejs-geometry/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-interaction](skills/third-party/cloudai-x/threejs-interaction/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-lighting](skills/third-party/cloudai-x/threejs-lighting/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-loaders](skills/third-party/cloudai-x/threejs-loaders/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-materials](skills/third-party/cloudai-x/threejs-materials/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-performance](skills/third-party/cloudai-x/threejs-performance/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-postprocessing](skills/third-party/cloudai-x/threejs-postprocessing/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-react-three-fiber](skills/third-party/cloudai-x/threejs-react-three-fiber/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-shaders](skills/third-party/cloudai-x/threejs-shaders/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [threejs-textures](skills/third-party/cloudai-x/threejs-textures/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [modern-web-guidance](skills/third-party/googlechrome/modern-web-guidance/SKILL.md) | GoogleChrome (Google) | https://github.com/GoogleChrome/modern-web-guidance | Apache-2.0 | Apache-2.0 license with attribution; see `ORIGIN.md` |
 | [higgsfield-brandkit](skills/third-party/higgsfield-ai/higgsfield-brandkit/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [higgsfield-faceless-video](skills/third-party/higgsfield-ai/higgsfield-faceless-video/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
