@@ -1,4 +1,18 @@
 {
   "$schema": "./schemas/catalog.schema.json",
-  "skills": []
+  "skills": [
+    {
+      "name": "find-skills",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "author": "vercel-labs",
+      "owner": "third-party/vercel-labs",
+      "license": "MIT",
+      "source": "https://github.com/vercel-labs/skills/tree/e7fd0e9e52f029fe87729d8185cb8caf7049f678/skills/find-skills",
+      "tags": [
+        "discovery",
+        "installer"
+      ],
+      "path": "skills/third-party/vercel-labs/find-skills/SKILL.md"
+    }
+  ]
 }

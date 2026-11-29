@@ -7,7 +7,7 @@ AI skills collected in one place, with **provenance and licensing declared per s
 <!-- CATALOG:START -->
 | Skill | Author | Provenance | License | Description |
 | --- | --- | --- | --- | --- |
-| _No skills yet._ | | | | |
+| [find-skills](skills/third-party/vercel-labs/find-skills/SKILL.md) | vercel-labs | third-party/vercel-labs | MIT | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill. |
 <!-- CATALOG:END -->
 
 ## Structure

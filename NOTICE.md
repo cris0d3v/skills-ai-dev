@@ -12,6 +12,6 @@ These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` w
 
 | Skill | Original author | Source | Upstream license | Permission |
 | --- | --- | --- | --- | --- |
-| _No third-party skills yet._ | | | | |
+| [find-skills](skills/third-party/vercel-labs/find-skills/SKILL.md) | vercel-labs (Vercel, Inc.) | https://github.com/vercel-labs/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 
 When adding a third-party skill, complete this table and its `ORIGIN.md`. If you cannot document the usage permission, do not publish it here.
