@@ -26,6 +26,7 @@ These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` w
 | [threejs-react-three-fiber](skills/third-party/cloudai-x/threejs-react-three-fiber/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [threejs-shaders](skills/third-party/cloudai-x/threejs-shaders/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [threejs-textures](skills/third-party/cloudai-x/threejs-textures/SKILL.md) | CloudAI-X | https://github.com/CloudAI-X/threejs-skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [webgpu-threejs-tsl](skills/third-party/dgreenheck/webgpu-threejs-tsl/SKILL.md) | dgreenheck | https://github.com/dgreenheck/webgpu-claude-skill | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [modern-web-guidance](skills/third-party/googlechrome/modern-web-guidance/SKILL.md) | GoogleChrome (Google) | https://github.com/GoogleChrome/modern-web-guidance | Apache-2.0 | Apache-2.0 license with attribution; see `ORIGIN.md` |
 | [higgsfield-brandkit](skills/third-party/higgsfield-ai/higgsfield-brandkit/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [higgsfield-faceless-video](skills/third-party/higgsfield-ai/higgsfield-faceless-video/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
