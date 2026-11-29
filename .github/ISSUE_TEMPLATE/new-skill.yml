@@ -1,0 +1,43 @@
+name: New skill
+description: Propose a skill for the catalog
+title: "feat: add "
+body:
+  - type: input
+    id: skill-name
+    attributes:
+      label: Skill name (kebab-case)
+      placeholder: my-skill
+    validations:
+      required: true
+  - type: dropdown
+    id: provenance
+    attributes:
+      label: Provenance
+      options:
+        - Own
+        - Third-party
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX or proprietary)
+      placeholder: MIT
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL (required for third-party skills)
+      placeholder: https://...
+  - type: textarea
+    id: permission
+    attributes:
+      label: Usage permission (required for third-party skills)
+      description: How permission to publish this skill was obtained.
+  - type: textarea
+    id: description
+    attributes:
+      label: What the skill does and when to use it
+    validations:
+      required: true
