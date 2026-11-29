@@ -16,6 +16,134 @@
       "path": "skills/third-party/googlechrome/modern-web-guidance/SKILL.md"
     },
     {
+      "name": "higgsfield-brandkit",
+      "description": "Create and extend complete visual brand systems through the Higgsfield CLI and bundled deterministic local tooling: palettes, SVG logo marks, typography, mockups, social graphics, packaging, signage, merchandise, posters, presentation decks, and editable PPTX/PDF brandbooks. Preserves official supplied assets, persists approvals locally, and regenerates only dependent outputs. Use when: \"create a brand kit\", \"make a visual identity\", \"design a logo and brandbook\", \"apply this logo to branded assets\", \"make packaging or signage\", or \"extend our existing branding\". Chain with higgsfield-generate for general image production and Marketing Studio brand-kits when importing website metadata for ads. NOT for unbranded image generation (use higgsfield-generate), product catalog photography (use higgsfield-product-photoshoot), website implementation (use higgsfield-websites), or native Figma/Canva/PSD/AI delivery.",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-brandkit",
+      "tags": [
+        "branding",
+        "design",
+        "assets"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-brandkit/SKILL.md"
+    },
+    {
+      "name": "higgsfield-faceless-video",
+      "description": "Create a finished faceless explainer, documentary, illustrated story or children's music video, or edit a previously created faceless video. Use when: \"make a faceless video\", \"create a narrated explainer\", \"make a children's song video\", \"edit this faceless video\". NOT for: a single silent clip, ads or UGC, unrelated footage edits, or script-only requests.",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-faceless-video",
+      "tags": [
+        "video",
+        "narration",
+        "editing"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-faceless-video/SKILL.md"
+    },
+    {
+      "name": "higgsfield-generate",
+      "description": "Generate images/videos/3D assets/audio via Higgsfield AI. Defaults:\nGPT Image 2.6 for images, animated GIFs and SVG, Seedance 2.5 for\nvideo, Nano Banana 2 for cartoon characters, Marketing\nStudio for ads, Seed Audio 1.0 for audio.\nUse when: \"generate an image\", \"make a video\", \"animate\nthis photo\", \"image-to-video\", \"edit/stylize/remix this\nimage\", \"reframe this video\", \"edit this video from a\nsketch\", \"create a 3D model/GLB\", \"create a sound effect\",\n\"make music\", \"text-to-audio\", \"create an ad\", \"make a UGC\nvideo\", \"unboxing\", \"presenter video\", \"import product from\nURL\", or \"analyze video virality\". Supports generic generation,\nworkflows, Marketing Studio, and Virality Predictor.\nChain with higgsfield-soul-id for face/identity consistency.\nNOT for: Soul training, brand systems/brandbooks (use\nhiggsfield-brandkit), photoshoots, cards, YouTube thumbnails\n(use higgsfield-youtube-thumbnail), explainers (use\nhiggsfield-video-explainer), playable games/assets (use\nhiggsfield-websites), or TTS.",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-generate",
+      "tags": [
+        "image-generation",
+        "video",
+        "3d",
+        "audio"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-generate/SKILL.md"
+    },
+    {
+      "name": "higgsfield-marketplace-cards",
+      "description": "Generate marketplace product image cards through Higgsfield: compliant\nmain image, secondary product images, and A+ style content modules. Use when\nthe user asks for marketplace listing images, product detail cards,\nsecondary product images, product infographics, lifestyle listing shots,\nA+ style content, marketplace image sets, or sales-ready product visuals.\nBackend owns marketplace compliance references and prompt templates; this skill\nonly routes user intent to the CLI.\nNOT for generic brand product photography without marketplace/listing context\n(use higgsfield-product-photoshoot), video generation or UGC ads (use\nhiggsfield-generate), or Soul Character training (use higgsfield-soul-id).",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-marketplace-cards",
+      "tags": [
+        "marketplace",
+        "product-images",
+        "ecommerce"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-marketplace-cards/SKILL.md"
+    },
+    {
+      "name": "higgsfield-product-photoshoot",
+      "description": "Generate brand-quality product images through Higgsfield product-photoshoot\nprompt enhancement on GPT Image 2 / gpt_image_2. Entry point for professional\nbrand/product visuals.\nUse when: \"product photo\", \"studio shot\", \"lifestyle image\", \"Pinterest pin\",\n\"hero/banner\", \"carousel\", \"ad creative\", \"Meta ads\", \"virtual try-on\",\n\"model wearing\", \"person holding product\", \"closeup with hands\",\n\"levitating/floating/splash product\", \"CGI/surreal product\", \"restyle\",\n\"seasonal/aesthetic variation\", or any product, brand, or paid-social creative.\nModes: product_shot, lifestyle_scene, closeup_product_with_person,\nmoodboard_pin, hero_banner, social_carousel, ad_creative_pack,\nvirtual_model_tryout, conceptual_product, restyle. Backend assembles the final\nprompt; never freehand it.\nNOT for: no-product text-to-image (use higgsfield-generate), branded avatar\nvideo (use higgsfield-generate Marketing Studio), marketplace listing cards\n(use higgsfield-marketplace-cards), Soul Character training (use\nhiggsfield-soul-id).",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-product-photoshoot",
+      "tags": [
+        "product-photos",
+        "marketing",
+        "images"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-product-photoshoot/SKILL.md"
+    },
+    {
+      "name": "higgsfield-soul-id",
+      "description": "Train a Soul Character — a personalized model on a person's face that\nHiggsfield uses for identity-faithful image and video generation.\nUse when: \"create my Soul\", \"train my face\", \"make my digital twin\",\n\"build me an avatar\", \"learn my appearance\", \"create a character of me\",\n\"set up identity for video\", \"I want my face in generated images\".\nChain: train Soul (one-time, returns reference_id) → use in\nhiggsfield-generate via `--soul-id <id>` with models like\n`text2image_soul_v2` or `soul_cinematic`.\nNOT for: one-shot face swaps (use higgsfield-generate with --image),\nnamed-character / non-photo avatars (use higgsfield-generate with prompt).",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-soul-id",
+      "tags": [
+        "identity",
+        "avatars",
+        "personalization"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-soul-id/SKILL.md"
+    },
+    {
+      "name": "higgsfield-video-explainer",
+      "description": "Compatibility entry for the former video explainer skill. Use when: the user explicitly invokes higgsfield-video-explainer or continues its existing workflow. NOT for: new generic explainer requests, ads, single clips, or unrelated video edits.",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-video-explainer",
+      "tags": [
+        "video",
+        "compatibility",
+        "explainer"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-video-explainer/SKILL.md"
+    },
+    {
+      "name": "higgsfield-websites",
+      "description": "Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield website …`). Each is a React 19 + TanStack Start SSR app in one Cloudflare Worker (D1/R2/KV/DO/Containers). THREE product types, picked via `--type` on create: `website` (standalone, no Higgsfield integration — references/website-flow.md), `app` (Sign in with Higgsfield + fnf SDK, Quanta — references/app-flow.md), `game` (realtime multiplayer rooms — references/game-flow.md). Routes to the right flow; each carries its own rules and deploy/publish gates.\nUse when: \"build me a website\", \"make a landing page\", \"create a web app\", \"build a SaaS dashboard / portfolio\", \"make me a game\", \"deploy this site\", \"publish\". Also owns GAME ART: \"make a spritesheet\", \"tileable texture\", \"animate a 3D character\", game music/SFX — see the game-* references.\nNOT for: single image/video/audio generation (higgsfield-generate), product photos (higgsfield-product-photoshoot), marketplace cards (higgsfield-marketplace-cards).",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-websites",
+      "tags": [
+        "websites",
+        "apps",
+        "games",
+        "deployment"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-websites/SKILL.md"
+    },
+    {
+      "name": "higgsfield-youtube-thumbnail",
+      "description": "Create high-click-through YouTube thumbnails and vertical video covers through the Higgsfield CLI. Builds a truthful information-gap concept, preserves up to three referenced identities, supports logos and controlled variants, renders the main image with Nano Banana Pro, and applies focused Seedream edits. Use when: \"make a YouTube thumbnail\", \"thumbnail for this video\", \"MrBeast-style cover\", \"Shorts cover\", or \"Instagram video cover\". Chain after any video workflow once its truthful topic and visual direction are known. NOT for producing the video itself (use higgsfield-generate), product catalog photos (use higgsfield-product-photoshoot), or marketplace cards (use higgsfield-marketplace-cards).",
+      "author": "higgsfield-ai",
+      "owner": "third-party/higgsfield-ai",
+      "license": "MIT",
+      "source": "https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-youtube-thumbnail",
+      "tags": [
+        "thumbnails",
+        "youtube",
+        "design"
+      ],
+      "path": "skills/third-party/higgsfield-ai/higgsfield-youtube-thumbnail/SKILL.md"
+    },
+    {
       "name": "find-skills",
       "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
       "author": "vercel-labs",

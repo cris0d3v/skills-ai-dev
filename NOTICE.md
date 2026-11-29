@@ -13,6 +13,15 @@ These live in `skills/third-party/<author>/`. Each one includes an `ORIGIN.md` w
 | Skill | Original author | Source | Upstream license | Permission |
 | --- | --- | --- | --- | --- |
 | [modern-web-guidance](skills/third-party/googlechrome/modern-web-guidance/SKILL.md) | GoogleChrome (Google) | https://github.com/GoogleChrome/modern-web-guidance | Apache-2.0 | Apache-2.0 license with attribution; see `ORIGIN.md` |
+| [higgsfield-brandkit](skills/third-party/higgsfield-ai/higgsfield-brandkit/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-faceless-video](skills/third-party/higgsfield-ai/higgsfield-faceless-video/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-generate](skills/third-party/higgsfield-ai/higgsfield-generate/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-marketplace-cards](skills/third-party/higgsfield-ai/higgsfield-marketplace-cards/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-product-photoshoot](skills/third-party/higgsfield-ai/higgsfield-product-photoshoot/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-soul-id](skills/third-party/higgsfield-ai/higgsfield-soul-id/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-video-explainer](skills/third-party/higgsfield-ai/higgsfield-video-explainer/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-websites](skills/third-party/higgsfield-ai/higgsfield-websites/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
+| [higgsfield-youtube-thumbnail](skills/third-party/higgsfield-ai/higgsfield-youtube-thumbnail/SKILL.md) | higgsfield-ai (Higgsfield AI) | https://github.com/higgsfield-ai/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 | [find-skills](skills/third-party/vercel-labs/find-skills/SKILL.md) | vercel-labs (Vercel, Inc.) | https://github.com/vercel-labs/skills | MIT | MIT license with attribution; see `ORIGIN.md` |
 
 When adding a third-party skill, complete this table and its `ORIGIN.md`. If you cannot document the usage permission, do not publish it here.
