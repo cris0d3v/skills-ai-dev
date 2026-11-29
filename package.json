@@ -11,9 +11,12 @@
   "scripts": {
     "catalog:build": "node scripts/build-catalog.mjs",
     "catalog:check": "node scripts/validate.mjs",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
     "validate": "pnpm catalog:check"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.9",
     "ajv": "8.17.1",
     "yaml": "2.8.1"
   }
